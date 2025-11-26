@@ -2,7 +2,7 @@
 
 ---
 ## Dubstep Neutron / Proton Launchers `WIP`:
-- Newest changes
+- Checked mod works with 4.2.
 ---
 
 ---
