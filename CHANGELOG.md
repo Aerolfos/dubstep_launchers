@@ -2,6 +2,11 @@
 
 ---
 ## Dubstep Neutron / Proton Launchers `WIP`:
+- Newest changes
+---
+
+---
+## [Dubstep Neutron / Proton Launchers `v1.2.3`](https://github.com/Aerolfos/dubstep_launchers/releases/tag/v1.2.3):
 - Checked mod works with 4.2.
 ---
 
